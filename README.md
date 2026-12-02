@@ -6,4 +6,4 @@ A really funny count who already has been counted : **<!-- C -->
 see you next cron job
 
 yup action got down
-actions down times : 1
+actions down times : 2
